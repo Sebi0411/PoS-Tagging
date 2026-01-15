@@ -1,0 +1,404 @@
+SUMMARY
+====================================================================================================
+Errors only BNB makes (FNB correct):  3353
+Errors only FNB makes (BNB correct):  2072
+Errors both methods make:             5078
+
+====================================================================================================
+WORDS ONLY BNB GETS WRONG (FNB gets these right)
+====================================================================================================
+Total: 3353 errors
+
+Word                 Gold POS     BNB Pred     Context                                           
+----------------------------------------------------------------------------------------------------
+'round               ADP_FUNC     ADV          body ['round] the                                 
+1960's               NUM          NOUN         above [1960's] record                             
+2-year-old           ADJ          NOUN         a [2-year-old] child                              
+33-1                 NUM          NOUN         to [33-1] 2                                       
+about                ADP_FUNC     ADV          and [about] it                                    
+about                ADP_FUNC     ADV          and [about] what                                  
+about                ADP_FUNC     ADV          than [about] any                                  
+about                ADP_FUNC     ADV          till [about] a                                    
+about                ADV          ADP_FUNC     ( [about] 12                                      
+about                ADV          ADP_FUNC     ( [about] twenty                                  
+about                ADV          ADP_FUNC     , [about] 3/4                                     
+about                ADV          ADP_FUNC     , [about] 35                                      
+about                ADV          ADP_FUNC     , [about] 400                                     
+about                ADV          ADP_FUNC     , [about] 7.5                                     
+about                ADV          ADP_FUNC     , [about] four                                    
+about                ADV          ADP_FUNC     -- [about] 25,000                                 
+about                ADV          ADP_FUNC     -- [about] 4.5                                    
+about                ADV          ADP_FUNC     -- [about] two                                    
+about                ADV          ADP_FUNC     : [about] three                                   
+about                ADV          ADP_FUNC     <START> [about] 1500                              
+about                ADV          ADP_FUNC     <START> [about] 500                               
+about                ADV          ADP_FUNC     <START> [about] 70                                
+about                ADV          ADP_FUNC     <START> [about] 75                                
+about                ADV          ADP_FUNC     <START> [about] that                              
+about                ADV          ADP_FUNC     `` [about] five                                   
+about                ADV          ADP_FUNC     am [about] to                                     
+about                ADV          ADP_FUNC     are [about] 200                                   
+about                ADV          ADP_FUNC     are [about] 3,325                                 
+about                ADV          ADP_FUNC     are [about] to                                    
+about                ADV          ADP_FUNC     began [about] six                                 
+about                ADV          ADP_FUNC     bernoulli [about] 1700                            
+about                ADV          ADP_FUNC     blake [about] three                               
+about                ADV          ADP_FUNC     born [about] 1565                                 
+about                ADV          ADP_FUNC     cast [about] as                                   
+about                ADV          ADP_FUNC     casting [about] for                               
+about                ADV          ADP_FUNC     consumes [about] 25                               
+about                ADV          ADP_FUNC     contained [about] nine                            
+about                ADV          ADP_FUNC     direct [about] six                                
+about                ADV          ADP_FUNC     earnest [about] 1912                              
+about                ADV          ADP_FUNC     exceeds [about] six                               
+about                ADV          ADP_FUNC     gets [about] 100                                  
+about                ADV          ADP_FUNC     housed [about] 2,000                              
+about                ADV          ADP_FUNC     illinois [about] 13                               
+about                ADV          ADP_FUNC     is [about] 100                                    
+about                ADV          ADP_FUNC     is [about] 1500                                   
+about                ADV          ADP_FUNC     is [about] 2:30                                   
+about                ADV          ADP_FUNC     is [about] 2:35                                   
+about                ADV          ADP_FUNC     is [about] as                                     
+about                ADV          ADP_FUNC     is [about] fifty-five                             
+about                ADV          ADP_FUNC     is [about] to                                     
+about                ADV          ADP_FUNC     it [about] fifty                                  
+about                ADV          ADP_FUNC     kicked [about] 110                                
+about                ADV          ADP_FUNC     kicked [about] 20                                 
+about                ADV          ADP_FUNC     lies [about] thirty-one                           
+about                ADV          ADP_FUNC     looking [about] at                                
+about                ADV          ADP_FUNC     milling [about] of                                
+about                ADV          ADP_FUNC     moved [about] from                                
+about                ADV          ADP_FUNC     only [about] 10                                   
+about                ADV          ADP_FUNC     only [about] six                                  
+about                ADV          ADP_FUNC     pawing [about] in                                 
+about                ADV          ADP_FUNC     plane [about] twenty                              
+about                ADV          ADP_FUNC     play [about] with                                 
+about                ADV          ADP_FUNC     practice [about] 25                               
+about                ADV          ADP_FUNC     practice [about] two                              
+about                ADV          ADP_FUNC     seemed [about] to                                 
+about                ADV          ADP_FUNC     show [about] as                                   
+about                ADV          ADP_FUNC     simmer [about] 10                                 
+about                ADV          ADP_FUNC     takes [about] 16                                  
+about                ADV          ADP_FUNC     talked [about] until                              
+about                ADV          ADP_FUNC     totalled [about] 123                              
+about                ADV          ADP_FUNC     usually [about] four                              
+about                ADV          ADP_FUNC     was [about] 1                                     
+about                ADV          ADP_FUNC     was [about] 50                                    
+about                ADV          ADP_FUNC     was [about] that                                  
+about                ADV          ADP_FUNC     was [about] to                                    
+about                ADV          ADP_FUNC     which [about] one                                 
+about                PART_INT_QL  ADP_FUNC     gets [about] in                                   
+above                ADP_FUNC     ADV          billion [above] 1960's                            
+above                ADV          ADP_FUNC     ) [above] ,                                       
+above                ADV          ADP_FUNC     , [above] ,                                       
+above                ADV          ADP_FUNC     , [above] .                                       
+above                ADV          ADP_FUNC     <START> [above] ,                                 
+above                ADV          ADP_FUNC     af [above] ,                                      
+above                ADV          ADP_FUNC     and [above] .                                     
+above                ADV          ADP_FUNC     are [above] being                                 
+above                ADV          ADP_FUNC     examples [above] ,                                
+above                ADV          ADP_FUNC     from [above] ,                                    
+above                ADV          ADP_FUNC     from [above] .                                    
+above                ADV          ADP_FUNC     gallery [above] ,                                 
+above                ADV          ADP_FUNC     given [above] .                                   
+above                ADV          ADP_FUNC     indicated [above] ,                               
+above                ADV          ADP_FUNC     mentioned [above] ,                               
+above                ADV          ADP_FUNC     mentioned [above] :                               
+above                ADV          ADP_FUNC     openings [above] ,                                
+above                ADV          ADP_FUNC     parapets [above] ,                                
+above                ADV          ADP_FUNC     presented [above] confirm                         
+above                ADV          ADP_FUNC     section [above] ,                                 
+above                ADV          ADP_FUNC     steps [above] .                                   
+above                ADV          ADP_FUNC     windows [above] ,                                 
+absent               VERB         ADJ          to [absent] himself                               
+... and 3253 more
+
+====================================================================================================
+WORDS ONLY FNB GETS WRONG (BNB gets these right)
+====================================================================================================
+Total: 2072 errors
+
+Word                 Gold POS     FNB Pred     Context                                           
+----------------------------------------------------------------------------------------------------
+about                ADP_FUNC     ADV          , [about] that                                    
+about                ADP_FUNC     ADV          all [about] and                                   
+about                ADP_FUNC     ADV          care [about] that                                 
+about                ADP_FUNC     ADV          careful [about] that                              
+about                ADP_FUNC     ADV          do [about] that                                   
+about                ADP_FUNC     ADV          done [about] two                                  
+about                ADP_FUNC     ADV          funny [about] that                                
+about                ADP_FUNC     ADV          him [about] fifteen                               
+about                ADP_FUNC     ADV          me [about] that                                   
+about                ADP_FUNC     ADV          met [about] two                                   
+about                ADP_FUNC     ADV          night [about] one                                 
+about                ADP_FUNC     ADV          returned [about] 45                               
+about                ADP_FUNC     ADV          running [about] 200                               
+about                ADP_FUNC     ADV          said [about] that                                 
+about                ADP_FUNC     ADV          thinking [about] that                             
+about                ADP_FUNC     ADV          told [about] or                                   
+about                ADP_FUNC     ADV          town [about] twenty                               
+about                ADP_FUNC     ADV          what [about] that                                 
+about                ADV          ADP_FUNC     and [about] a                                     
+about                ADV          ADP_FUNC     and [about] double                                
+about                ADV          ADP_FUNC     at [about] 45-degree                              
+about                ADV          ADP_FUNC     at [about] the                                    
+about                ADV          ADP_FUNC     for [about] half                                  
+about                ADV          ADP_FUNC     from [about] sept.                                
+about                ADV          ADP_FUNC     in [about] an                                     
+about                ADV          ADP_FUNC     of [about] 30%                                    
+about                ADV          ADP_FUNC     of [about] af                                     
+about                ADV          ADP_FUNC     of [about] the                                    
+about                ADV          ADP_FUNC     to [about] $1.8                                   
+about                ADV          ADP_FUNC     to [about] $15,000,000                            
+about                ADV          ADP_FUNC     to [about] a                                      
+about                ADV          ADP_FUNC     with [about] the                                  
+about                PART_INT_QL  ADV          gets [about] in                                   
+above                ADJ          ADP_FUNC     the [above] diseases                              
+above                ADJ          ADP_FUNC     the [above] exposition                            
+above                ADJ          ADP_FUNC     the [above] expression                            
+above                ADJ          ADP_FUNC     the [above] issue                                 
+above                ADJ          ADP_FUNC     the [above] parasites                             
+above                ADP_FUNC     ADV          conveyor [above] feeding                          
+above                ADV          ADP_FUNC     3 [above] by                                      
+above                ADV          ADP_FUNC     8 [above] by                                      
+account              VERB         NOUN         not [account] for                                 
+account              VERB         NOUN         reasonably [account] for                          
+act                  NOUN         VERB         fourth [act] where                                
+act                  NOUN         VERB         the [act] further                                 
+act                  VERB         NOUN         not [act] in                                      
+act                  VERB         NOUN         to [act] ,                                        
+act                  VERB         NOUN         to [act] .                                        
+act                  VERB         NOUN         to [act] as                                       
+act                  VERB         NOUN         to [act] in                                       
+act                  VERB         NOUN         to [act] the                                      
+active               NOUN         ADJ          detergent [active] is                             
+acts                 VERB         NOUN         primarily [acts] to                               
+address              VERB         NOUN         now [address] ourselves                           
+advertising          NOUN         VERB         company's [advertising] manager                   
+aegean               NOUN         ADJ          the [aegean] world                                
+aids                 VERB         NOUN         daily [aids] in                                   
+aim                  VERB         NOUN         not [aim] at                                      
+alert                NOUN         ADJ          airborne [alert] system                           
+alien                NOUN         ADJ          nonresident [alien] and                           
+alike                ADJ          ADV          much [alike] :                                    
+almost               ADV          PART_INT_QL  , [almost] always                                 
+almost               ADV          PART_INT_QL  , [almost] numenous                               
+almost               ADV          PART_INT_QL  <START> [almost] immediately                      
+almost               ADV          PART_INT_QL  face [almost] ugly                                
+almost               ADV          PART_INT_QL  finished [almost] together                        
+almost               ADV          PART_INT_QL  or [almost] regardless                            
+almost               ADV          PART_INT_QL  they [almost] never                               
+almost               ADV          PART_INT_QL  was [almost] always                               
+almost               ADV          PART_INT_QL  was [almost] friendly                             
+along                ADP_FUNC     ADV          , [along] with                                    
+along                ADP_FUNC     ADV          <START> [along] with                              
+along                ADP_FUNC     ADV          and [along] .                                     
+along                ADP_FUNC     ADV          hues [along] with                                 
+along                ADP_FUNC     ADV          pool [along] with                                 
+along                ADV          ADP_FUNC     bring [along] the                                 
+along                ADV          ADP_FUNC     coming [along] fine                               
+along                ADV          ADP_FUNC     passed [along] a                                  
+alternative          NOUN         ADJ          possible [alternative] order                      
+amateur              ADJ          NOUN         for [amateur] comedy                              
+ambush               VERB         NOUN         would [ambush] ,                                  
+amount               VERB         NOUN         well [amount] instead                             
+amounts              VERB         NOUN         , [amounts] to                                    
+amounts              VERB         NOUN         the [amounts] of                                  
+amounts              VERB         NOUN         what [amounts] to                                 
+amounts              VERB         NOUN         which [amounts] to                                
+amply                ADV          PART_INT_QL  approach [amply] confirm                          
+answer               VERB         NOUN         can't [answer] ,                                  
+answer               VERB         NOUN         can't [answer] back                               
+answer               VERB         NOUN         didn't [answer] .                                 
+answer               VERB         NOUN         didn't [answer] this                              
+answer               VERB         NOUN         not [answer] .                                    
+answer               VERB         NOUN         to [answer] (                                     
+answer               VERB         NOUN         to [answer] ,                                     
+answer               VERB         NOUN         to [answer] the                                   
+answer               VERB         NOUN         would [answer] ;                                  
+answers              NOUN         VERB         the [answers] right                               
+around               ADP_FUNC     ADV          <START> [around] that                             
+around               ADP_FUNC     ADV          always [around] .                                 
+around               ADP_FUNC     ADV          talking [around] and                              
+... and 1972 more
+
+====================================================================================================
+WORDS BOTH BNB AND FNB GET WRONG
+====================================================================================================
+Total: 5078 errors
+
+Word                 Gold POS     Predicted    Context                                           
+----------------------------------------------------------------------------------------------------
+$50                  NUM          NOUN         fee [$50] )                                       
+'48                  ADJ          NUM          ( ['48] )                                         
+,                    ADV          PUNCT        eh [,] la                                         
+1                    NOUN         NUM          of [1] and                                        
+2                    ADP_FUNC     NUM          burden [2] myself                                 
+7                    NOUN         NUM          of [7] is                                         
+7                    NOUN         NUM          of [7] of                                         
+7                    NOUN         NUM          on [7] ,                                          
+a                    ADP_FUNC     DET          `` [a] la                                         
+a                    ADP_FUNC     DET          stew [a] la                                       
+a                    NOUN         DET          ( [a] )                                           
+a                    NOUN         DET          <START> [a] &                                     
+a                    NOUN         DET          `` [a] ''                                         
+a                    NOUN         DET          and [a] &                                         
+a                    NOUN         DET          for [a] (                                         
+a                    NOUN         DET          for [a] is                                        
+a                    NOUN         DET          in [a] (                                          
+a                    NOUN         DET          in [a] ,                                          
+a                    NOUN         DET          mr. [a] both                                      
+a                    NOUN         DET          mr. [a] has                                       
+a                    NOUN         DET          of [a] ,                                          
+a                    NOUN         DET          picture [a] ,                                     
+a                    NOUN         DET          picture [a] .                                     
+a                    NOUN         DET          piece [a] are                                     
+a                    NOUN         DET          piece [a] inside                                  
+a                    NOUN         DET          piece [a] so                                      
+a                    NOUN         DET          texas [a] &                                       
+aboard               ADP_FUNC     ADV          sailed [aboard] one's                             
+aboard               ADP_FUNC     ADV          there [aboard] the                                
+aboard               ADP_FUNC     ADV          use [aboard] boats                                
+about                ADP_FUNC     ADV          at [about] 6                                      
+about                ADV          ADP_FUNC     , [about] which                                   
+about                ADV          ADP_FUNC     <START> [about] dawn                              
+about                ADV          ADP_FUNC     <START> [about] the                               
+about                ADV          ADP_FUNC     <START> [about] two-thirds                        
+about                ADV          ADP_FUNC     are [about] an                                    
+about                ADV          ADP_FUNC     averaging [about] 25%                             
+about                ADV          ADP_FUNC     balls [about] the                                 
+about                ADV          ADP_FUNC     bring [about] a                                   
+about                ADV          ADP_FUNC     bringing [about] change                           
+about                ADV          ADP_FUNC     burrow [about] the                                
+about                ADV          ADP_FUNC     climbed [about] 5%                                
+about                ADV          ADP_FUNC     constrictor [about] match                         
+about                ADV          ADP_FUNC     contain [about] a                                 
+about                ADV          ADP_FUNC     cost [about] $.65                                 
+about                ADV          ADP_FUNC     costs [about] 79-cents                            
+about                ADV          ADP_FUNC     dream [about] .                                   
+about                ADV          ADP_FUNC     drunk [about] half                                
+about                ADV          ADP_FUNC     each [about] af                                   
+about                ADV          ADP_FUNC     goes [about] as                                   
+about                ADV          ADP_FUNC     home [about] a                                    
+about                ADV          ADP_FUNC     hopples [about] november                          
+about                ADV          ADP_FUNC     increasing [about] 7%                             
+about                ADV          ADP_FUNC     is [about] the                                    
+about                ADV          ADP_FUNC     journalists [about] .                             
+about                ADV          ADP_FUNC     just [about] blew                                 
+about                ADV          ADP_FUNC     just [about] every                                
+about                ADV          ADP_FUNC     just [about] fill                                 
+about                ADV          ADP_FUNC     just [about] her                                  
+about                ADV          ADP_FUNC     just [about] impossible                           
+about                ADV          ADP_FUNC     just [about] made                                 
+about                ADV          ADP_FUNC     lag [about] 5%                                    
+about                ADV          ADP_FUNC     looked [about] .                                  
+about                ADV          ADP_FUNC     lounged [about] .                                 
+about                ADV          ADP_FUNC     nothing [about] .                                 
+about                ADV          ADP_FUNC     nuts [about] .                                    
+about                ADV          ADP_FUNC     only [about] $740                                 
+about                ADV          ADP_FUNC     only [about] the                                  
+about                ADV          ADP_FUNC     out [about] an                                    
+about                ADV          ADP_FUNC     overlap [about] 1/2''                             
+about                ADV          ADP_FUNC     places [about] a                                  
+about                ADV          ADP_FUNC     point [about] the                                 
+about                ADV          ADP_FUNC     raised [about] $2,000                             
+about                ADV          ADP_FUNC     reached [about] its                               
+about                ADV          ADP_FUNC     set [about] maximizing                            
+about                ADV          ADP_FUNC     situation [about] one-third                       
+about                ADV          ADP_FUNC     standing [about] outside                          
+about                ADV          ADP_FUNC     talking [about] .                                 
+about                ADV          ADP_FUNC     talking [about] ?                                 
+about                ADV          ADP_FUNC     thought [about] her                               
+about                ADV          ADP_FUNC     totalled [about] $5.4                             
+about                ADV          ADP_FUNC     tube [about] the                                  
+about                ADV          ADP_FUNC     usually [about] the                               
+about                ADV          ADP_FUNC     was [about] $1.9                                  
+about                ADV          ADP_FUNC     was [about] ,                                     
+about                ADV          ADP_FUNC     was [about] af                                    
+about                ADV          ADP_FUNC     was [about] became                                
+about                ADV          ADP_FUNC     was [about] what                                  
+about                ADV          ADP_FUNC     watch [about] .                                   
+about                ADV          ADP_FUNC     worry [about] ''                                  
+about                PART_INT_QL  ADP_FUNC     bring [about] ,                                   
+about                PART_INT_QL  ADP_FUNC     bringing [about] still                            
+about                PART_INT_QL  ADP_FUNC     brought [about] a                                 
+about                PART_INT_QL  ADP_FUNC     brought [about] widespread                        
+about                PART_INT_QL  ADP_FUNC     were [about] equal                                
+above                ADV          ADP_FUNC     described [above] and                             
+above                ADV          ADP_FUNC     from [above] and                                  
+abuse                VERB         NOUN         not [abuse] its                                   
+accomplished         ADJ          VERB         an [accomplished] man                             
+account              VERB         NOUN         could [account] quantitatively                    
+... and 4978 more
+
+====================================================================================================
+POS DISTRIBUTION IN ERRORS
+====================================================================================================
+
+This section shows which POS classes are most often misclassified in each category.
+
+--- ONLY BNB ERRORS (FNB gets these right) ---
+Total errors: 3353
+
+POS             Count      Percentage     
+----------------------------------------
+ADV             696         20.76%
+VERB            602         17.95%
+NOUN            573         17.09%
+PRON            453         13.51%
+PART_INT_QL     427         12.73%
+ADJ             320          9.54%
+ADP_FUNC        161          4.80%
+DET             97           2.89%
+OTHER           15           0.45%
+NUM             9            0.27%
+
+--- ONLY FNB ERRORS (BNB gets these right) ---
+Total errors: 2072
+
+POS             Count      Percentage     
+----------------------------------------
+NOUN            675         32.58%
+VERB            601         29.01%
+ADJ             230         11.10%
+ADV             198          9.56%
+ADP_FUNC        134          6.47%
+PART_INT_QL     114          5.50%
+DET             100          4.83%
+NUM             13           0.63%
+OTHER           6            0.29%
+PRON            1            0.05%
+
+--- BOTH BNB AND FNB ERRORS ---
+Total errors: 5078
+
+POS             Count      Percentage     
+----------------------------------------
+VERB            946         18.63%
+NOUN            936         18.43%
+PART_INT_QL     878         17.29%
+ADV             739         14.55%
+DET             479          9.43%
+ADJ             429          8.45%
+ADP_FUNC        372          7.33%
+PRON            237          4.67%
+OTHER           60           1.18%
+NUM             2            0.04%
+
+====================================================================================================
+COMPARATIVE POS STATISTICS
+====================================================================================================
+
+POS             Only BNB             Only FNB             Both Methods        
+                Count     %          Count     %          Count     %         
+----------------------------------------------------------------------------------------------------
+ADJ             320         9.54%   230        11.10%   429         8.45%
+ADP_FUNC        161         4.80%   134         6.47%   372         7.33%
+ADV             696        20.76%   198         9.56%   739        14.55%
+DET             97          2.89%   100         4.83%   479         9.43%
+NOUN            573        17.09%   675        32.58%   936        18.43%
+NUM             9           0.27%   13          0.63%   2           0.04%
+OTHER           15          0.45%   6           0.29%   60          1.18%
+PART_INT_QL     427        12.73%   114         5.50%   878        17.29%
+PRON            453        13.51%   1           0.05%   237         4.67%
+VERB            602        17.95%   601        29.01%   946        18.63%

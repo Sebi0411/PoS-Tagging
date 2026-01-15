@@ -1,0 +1,88 @@
+Processed tokens: 1161292
+Predicted-match rate vs gold (reduced classes): 488931/1161292 = 0.421
+
+Predicted class totals:
+  DET: 99046 | distinct words: 4
+  NOUN: 123249 | distinct words: 17925
+  OTHER: 610679 | distinct words: 29423
+  VERB: 140202 | distinct words: 10325
+  ADJ: 24005 | distinct words: 1879
+  ADP_FUNC: 141115 | distinct words: 30
+  ADV: 16357 | distinct words: 1527
+  NUM: 6639 | distinct words: 829
+
+Examples for DET:
+  the: 69971
+  a: 23196
+  an: 3740
+  no: 2139
+
+Examples for NOUN:
+  ``: 753
+  new: 717
+  first: 698
+  same: 668
+  he: 584
+  time: 537
+  man: 497
+  most: 489
+
+Examples for OTHER:
+  ,: 56515
+  .: 48346
+  of: 35999
+  that: 10427
+  he: 8891
+  '': 8573
+  it: 8392
+  ``: 8044
+
+Examples for VERB:
+  is: 10109
+  was: 9815
+  be: 6377
+  had: 5133
+  are: 4394
+  have: 3942
+  were: 3284
+  would: 2714
+
+Examples for ADJ:
+  other: 1702
+  never: 697
+  another: 684
+  however: 552
+  number: 472
+  water: 445
+  better: 414
+  later: 397
+
+Examples for ADP_FUNC:
+  and: 28870
+  to: 26158
+  in: 21337
+  for: 9489
+  with: 7289
+  on: 6741
+  at: 5372
+  by: 5306
+
+Examples for ADV:
+  only: 1748
+  early: 366
+  family: 331
+  really: 275
+  probably: 261
+  usually: 206
+  finally: 191
+  simply: 171
+
+Examples for NUM:
+  1: 529
+  2: 473
+  3: 289
+  4: 207
+  1960: 172
+  10: 152
+  5: 142
+  1961: 134
