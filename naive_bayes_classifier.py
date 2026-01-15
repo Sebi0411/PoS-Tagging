@@ -407,7 +407,7 @@ class NaiveBayesPOSClassifier:
         # Return POS with highest count for this word
         return self.word_pos_counts[word].most_common(1)[0][0]
     
-    def evaluate_on_folder(self, folder_path: str, method: str = 'cnb', cnb_weight: float = None) -> Dict:
+    def evaluate_on_folder(self, folder_path: str, method: str = 'cnb', cnb_weight: float = 0.98) -> Dict:
         """Evaluate classifier on test folder.
         
         Args:
